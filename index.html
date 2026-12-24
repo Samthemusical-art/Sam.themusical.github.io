@@ -51,12 +51,35 @@
     .footer{border-top-color:#e2a06a24}
     ::selection{background:#e2a06a;color:#211711}
     @media(prefers-reduced-motion:reduce){.social-card,.hero-browse,.contact-form button.contact-send{transition:none}}
+    /* Personal rhythm motifs and editorial details */
+    .hero h1 em{font-style:italic;color:#e2a06a;font-weight:400}
+    .instrument-index{display:flex;align-items:center;gap:clamp(16px,3vw,42px);padding:19px 22px;margin-top:-18px;margin-bottom:56px;border-top:1px solid #e2a06a55;border-bottom:1px solid #e2a06a28;color:#d6c5b4;font:italic 17px/1.2 var(--serif)}
+    .instrument-index span:not(.instrument-index-label){position:relative}
+    .instrument-index span:not(.instrument-index-label):after{content:"";position:absolute;left:0;right:100%;bottom:-5px;height:1px;background:#e2a06a;transition:right .24s ease}
+    .instrument-index span:not(.instrument-index-label):hover:after{right:0}
+    .instrument-index-label{margin-right:auto;color:#e7aa75;font:700 9px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+    .hero-art:before{content:"";position:absolute;z-index:2;top:8%;right:-17%;width:72%;aspect-ratio:1;border:1px solid #f1e6d733;border-radius:50%;box-shadow:0 0 0 18px #e2a06a0a,0 0 0 38px #e2a06a08;pointer-events:none}
+    .hero-art{outline:1px solid #e2a06a24;outline-offset:7px}
+    .navlinks a{position:relative}
+    .navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:#e2a06a;transition:right .2s ease}
+    .navlinks a:hover:after{right:0}
+    .section h2{position:relative}
+    .social-card{border-left:2px solid #e2a06a}
+    .event{position:relative}
+    .event:before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#e2a06a66,transparent);opacity:0;transition:opacity .25s ease}
+    .event:hover:before{opacity:1}
+    .show-tab{font-family:var(--sans)}
+    .award-list li{transition:transform .22s ease,border-color .22s ease}
+    .award-list li:hover{transform:translateY(-2px);border-color:#e2a06a}
+    @media(max-width:760px){.instrument-index{flex-wrap:wrap;gap:12px 20px;padding:16px 4px;margin-top:-5px;margin-bottom:36px;font-size:15px}.instrument-index-label{width:100%;margin:0 0 2px}.hero-art{outline-offset:4px}.hero-art:before{right:-32%;width:82%}}
+    @media(prefers-reduced-motion:reduce){.instrument-index span:after,.navlinks a:after,.event:before,.award-list li{transition:none}}
 </style>
 </head>
 <body>
   <header class="wrap nav"><a class="brand" href="#top">Sam Jolodari <i>●</i></a><button class="menu" aria-expanded="false" aria-controls="navlinks">Menu +</button><nav class="navlinks" id="navlinks"><a href="#social">Social</a><a href="#shows">Shows</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
   <main id="top">
-    <section class="wrap hero"><div><div class="eyebrow">Independent Percussionist & Drummer</div><h1>Meet Sam<br>Jolodari</h1><p>Sam Jolodari is a versatile percussionist and the founder and leader of Maze, with experience in Persian music, jazz, Latin, and various wind ensembles. Read more about his musical journey below.</p><div class="actions"><a class="button hero-browse" href="#shows">Browse shows <span>↗</span></a><a class="textlink" href="#social">Follow along</a></div></div><div class="hero-art" aria-label="Photo slideshow of Sam Jolodari and fellow musicians"><img class="gallery-image" id="galleryImage" src="gallery/slide-01.jpg" alt="Sam Jolodari performing live, photo 1 of 25"><div class="gallery-controls"><button class="gallery-arrow" id="galleryPrev" type="button" aria-label="Previous photo">‹</button><button class="gallery-arrow" id="galleryNext" type="button" aria-label="Next photo">›</button></div><div class="gallery-caption"><span class="gallery-caption-text">Live moments, on and off stage.</span><span class="gallery-count" id="galleryCount" aria-live="polite">01 / 25</span></div></div></section>
+    <section class="wrap hero"><div><div class="eyebrow">Independent Percussionist & Drummer</div><h1>Meet Sam<br><em>Jolodari</em></h1><p>Sam Jolodari is a versatile percussionist and the founder and leader of Maze, with experience in Persian music, jazz, Latin, and various wind ensembles. Read more about his musical journey below.</p><div class="actions"><a class="button hero-browse" href="#shows">Browse shows <span>↗</span></a><a class="textlink" href="#social">Follow along</a></div></div><div class="hero-art" aria-label="Photo slideshow of Sam Jolodari and fellow musicians"><img class="gallery-image" id="galleryImage" src="gallery/slide-01.jpg" alt="Sam Jolodari performing live, photo 1 of 25"><div class="gallery-controls"><button class="gallery-arrow" id="galleryPrev" type="button" aria-label="Previous photo">‹</button><button class="gallery-arrow" id="galleryNext" type="button" aria-label="Next photo">›</button></div><div class="gallery-caption"><span class="gallery-caption-text">Live moments, on and off stage.</span><span class="gallery-count" id="galleryCount" aria-live="polite">01 / 25</span></div></div></section>
+    <div class="wrap instrument-index" aria-label="Percussion instruments"><span class="instrument-index-label">In the hands</span><span>Tombak</span><span>Darbuka</span><span>Cajón</span><span>Drum set</span></div>
     <section class="section" id="social"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Stay connected</div><h2>Find me online</h2></div><p class="section-note">Follow along for music, performances, and updates.</p></div><div class="social-grid">
       <a class="social-card" href="https://www.youtube.com/@Sam.themusical" target="_blank" rel="noopener"><div><span class="social-mark">Watch & listen</span><h3>YouTube</h3><p>Visit Sam the Musical on YouTube</p></div><span class="social-arrow">↗</span></a>
       <a class="social-card" href="https://www.instagram.com/sam.themusical/" target="_blank" rel="noopener"><div><span class="social-mark">Follow along</span><h3>Instagram</h3><p>Follow @sam.themusical</p></div><span class="social-arrow">↗</span></a>
